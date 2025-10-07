@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 4828fcf8d09c49b499cde3977dec3f89
+labels:
+- Metal
+- Tile
+- Rust
+- Rusty
+timeCreated: 1431450354
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 40112
+  packageName: PBR Materials Sampler Pack
+  packageVersion: 1.1.1
+  assetPath: Assets/PBS Materials Variety Pack/Metal/Metal 5b.mat
+  uploadId: 521211

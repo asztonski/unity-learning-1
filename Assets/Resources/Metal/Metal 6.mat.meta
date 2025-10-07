@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0679a1e847d949441811602628f0723c
+labels:
+- Metal
+- Porous
+timeCreated: 1431453268
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 40112
+  packageName: PBR Materials Sampler Pack
+  packageVersion: 1.1.1
+  assetPath: Assets/PBS Materials Variety Pack/Metal/Metal 6.mat
+  uploadId: 521211

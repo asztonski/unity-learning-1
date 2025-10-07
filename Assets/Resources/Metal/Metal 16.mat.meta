@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ad9cf6a0e3dafe045b1db872d7703488
+labels:
+- Metal
+- Fence
+timeCreated: 1435016303
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 40112
+  packageName: PBR Materials Sampler Pack
+  packageVersion: 1.1.1
+  assetPath: Assets/PBS Materials Variety Pack/Metal/Metal 16.mat
+  uploadId: 521211
